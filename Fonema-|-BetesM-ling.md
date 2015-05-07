@@ -8,11 +8,9 @@ Un __fonema__ (del griego _φώνημα_, sonido de la voz) es la articulación 
 
 ##Características
 
-*__Diferenciadora__: cada fonema se delimita dentro del sistema por las cualidades que se distinguen de los demás sonidos.
-
-*__Indivisible__: no se puede descomponer en unidades menores.
-
-*__Abstracta__: no son sonidos, sino modelos o tipos ideales de sonidos.
+* __Diferenciadora__: cada fonema se delimita dentro del sistema por las cualidades que se distinguen de los demás sonidos.
+* __Indivisible__: no se puede descomponer en unidades menores.
+* __Abstracta__: no son sonidos, sino modelos o tipos ideales de sonidos.
 
 ##Fonemas del español
 
