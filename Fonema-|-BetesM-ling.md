@@ -24,7 +24,8 @@ Un __fonema__ (del griego _φώνημα_, sonido de la voz) es la articulación 
 6. __/f/__: Fonema labial, fricativo, sordo, oral, en muchas zonas se realiza fricativo bilabial[ɸ].
 7. __/G/__: Fonema obstruyente velar sonoro (grafías g y gu, alófonos: [g], [γ]).
 8. __/i/__: Fonema vocálico palatal y apertura mínima (alófono usual: [i], en diptongos: [j]).
-9. __/x/__: Fonema fricativo velar (grafías g y j, alófonos: [h], [x], [χ], [ħ] en algunas zonas)
+9. __/x/__: Fonema fricativo velar (grafías g y j, alófonos: [h], [x], [χ], [ħ] en algunas zonas).
+
 10.__/k/__: Fonema oclusivo velar sordo (grafías c, qu y k ).
 11.__/l/__: Fonema lateral (coronal-)alveolar.
 12.__/m/__: Fonema nasal labial (alófono usual: [m], ante a una f: [ɱ])
