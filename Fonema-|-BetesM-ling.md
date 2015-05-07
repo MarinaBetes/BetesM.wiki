@@ -38,3 +38,11 @@ Un __fonema__ (del griego _φώνημα_, sonido de la voz) es la articulación 
 20. __/t/__: Fonema oclusivo (coronal-)alveolar sordo.
 21. __/u/__: Fonema vocálico velar de apertura mínima (alófono usual: [u], en diptongos: [w]).
 22. __/y/__: Fonema sonorante palatal (grafía y, en las zonas yeístas también corresponde a ll. A principio de palabra se realiza como africada palatal, en interior de palabra algunas variedades lo pronuncian como aproximante [ʝ] o [ɟ͡ʝ], otras fricativa [ʃ] o [ʒ] y otras como oclusiva [ɟ]).
+
+###Tabla
+
+|········|Bilabial|Labiodental|Interdental|Dental|Alveolar|Palatal|Postalveolar|Velar|
+|:------:|:---------:|:---------:|:----:|:------:|:-----:|:----------:|:---:|
+|Oclusiva|p,b|·|·|t,d|·|·|·|k,g|
+|Nasal|m|·|·|·|n|ɲ|·|·|
+|Fricativa|·|f|θ|·|s|ʝ|·|x|
