@@ -40,8 +40,8 @@ Un ___fonema___ (del griego _φώνημα_, sonido de la voz) es la articulació
 ###Tabla
 
 
-|········|Bilabial|Labiodental|Interdental|Dental|Alveolar|Palatal|Postalveolar|Velar|
-|--------|:---------:|:---------:|:----:|:------:|:-----:|:----------:|:---:|:------:|
+|·|Bilabial|Labiodental|Interdental|Dental|Alveolar|Palatal|Postalveolar|Velar|
+|---|:---------:|:---------:|:----:|:------:|:-----:|:----------:|:---:|:------:|
 |__Oclusiva__|p,b|·|·|t,d|·|·|·|k,g|
 |__Nasal__|m|·|·|·|n|ɲ|·|·|
 |__Fricativa__|·|f|θ|·|s|ʝ|·|x|
