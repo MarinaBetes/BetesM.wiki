@@ -45,5 +45,9 @@ Un __fonema__ (del griego _φώνημα_, sonido de la voz) es la articulación 
 |········|Bilabial|Labiodental|Interdental|Dental|Alveolar|Palatal|Postalveolar|Velar|
 |:------:|:---------:|:---------:|:----:|:------:|:-----:|:----------:|:---:|:------:|
 |__Oclusiva__|p,b|·|·|t,d|·|·|·|k,g|
-|Nasal|m|·|·|·|n|ɲ|·|·|
-|Fricativa|·|f|θ|·|s|ʝ|·|x|
+|__Nasal__|m|·|·|·|n|ɲ|·|·|
+|__Fricativa__|·|f|θ|·|s|ʝ|·|x|
+|__Africada__|·|·|·|·|·|·|ʧ|·|
+|__Vibrante múltiple__|·|·|·|·|r|·|·|·|
+|__Vibrante simple__|·|·|·|·|ɾ|·|·|·|
+|__Lateral__|·|·|·|·|l|ʎ|·|·|
