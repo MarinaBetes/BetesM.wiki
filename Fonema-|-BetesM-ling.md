@@ -57,4 +57,4 @@ Un __fonema__ (del griego _φώνημα_, sonido de la voz) es la articulación 
 
 ##Bibliogafía
 
-Información sacada de [Wikipedia](http://es.wikipedia.org/wiki/Fonema"Fonema")
+Información sacada de [Wikipedia](http://es.wikipedia.org/wiki/Fonema)
