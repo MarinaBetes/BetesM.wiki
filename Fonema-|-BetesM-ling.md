@@ -4,12 +4,14 @@
 
 Un __fonema__ (del griego _φώνημα_, sonido de la voz) es la articulación mínima de un sonido vocálico y consonántico. Permiten distinguir entre diferentes significados en una lengua determinada.
 
->Por ejemplo, los sonidos __[p]__ y __[b]__ son fonemas del español porque existen palabras como /__p__ata/ y /__b__ata/ que tienen significado distinto y su pronunciación sólo difiere en relación con esos dos sonidos.
+>Por ejemplo, los sonidos __[p]__ y __[b]__ son fonemas del español porque existen palabras como _/pata/_ y _/bata/_ que tienen significado distinto y su pronunciación sólo difiere en relación con esos dos sonidos.
 
 ##Características
 
 *__Diferenciadora__: cada fonema se delimita dentro del sistema por las cualidades que se distinguen de los demás sonidos.
+
 *__Indivisible__: no se puede descomponer en unidades menores.
+
 *__Abstracta__: no son sonidos, sino modelos o tipos ideales de sonidos.
 
 ##Fonemas del español
