@@ -2,7 +2,7 @@
 
 ![letra f](http://rlv.zcache.com/letra_f_del_arco_iris_escultura_fotografica-r1023b80d0af24916a6e5490cef76693a_x7saz_8byvr_512.jpg)
 
-Un __fonema__ (del griego _φώνημα_, sonido de la voz) es la articulación mínima de un sonido vocálico y consonántico. Permiten distinguir entre diferentes significados en una lengua determinada.
+Un ___fonema___ (del griego _φώνημα_, sonido de la voz) es la articulación mínima de un sonido vocálico y consonántico. Permiten distinguir entre diferentes significados en una lengua determinada.
 
 >Por ejemplo, los sonidos __[p]__ y __[b]__ son fonemas del español porque existen palabras como _/pata/_ y _/bata/_ que tienen significado distinto y su pronunciación sólo difiere en relación con esos dos sonidos.
 
